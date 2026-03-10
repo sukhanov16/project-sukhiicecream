@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sukhi Ice Cream - Happiness in Every Scoop. Premium, joyful, and family-friendly ice cream.">
+    <title>Sukhi Ice Cream | Happiness in Every Scoop</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Promotional Banner -->
+    <div class="promo-banner">
+        <span>🎉 Special Offer: Buy 2 Scoops, Get 1 Free on all Classic Flavors this weekend! 🎉</span>
+        <button class="close-promo" aria-label="Close promotion"><i class="fas fa-times"></i></button>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-ice-cream logo-icon"></i> Sukhi<span>Ice Cream</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#flavors" class="nav-link">Flavors</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#locations" class="nav-link">Locations</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#flavors" class="btn btn-primary d-none-mobile">Order Now</a>
+                <button class="mobile-toggle" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="bounce-in">Happiness in<br>Every Scoop</h1>
+            <p class="fade-in">Discover our premium, hand-crafted ice creams made with natural ingredients and lots of love.</p>
+            <div class="hero-buttons fade-in-up">
+                <a href="#flavors" class="btn btn-primary btn-large">Order Now</a>
+                <a href="#flavors" class="btn btn-outline btn-large">Explore Flavors</a>
+            </div>
+        </div>
+        <div class="hero-image-container fade-in-right">
+            <img src="assets/images/hero.png" alt="Delicious Sukhi Ice Cream Scoops" class="hero-image floating-img">
+        </div>
+        <div class="wave-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C89.71,104.14,171,85.67,222.86,69.5,257.43,58.75,289.43,62.88,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-image-wrapper reveal">
+                <div class="img-blob">
+                    <!-- We'll use gallery image here for aesthetic -->
+                    <img src="assets/images/gallery-1.png" alt="Happy family eating ice cream" class="about-img">
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <h2 class="section-title">The <span class="text-accent">Sukhi</span> Story</h2>
+                <h3 class="mission-text">Bringing joy to families with premium quality ice cream.</h3>
+                <p>Welcome to Sukhi Ice Cream, where every scoop is a celebration! Founded with the belief that a simple treat can turn a good day into a great one, we are passionate about crafting the most purely delicious desserts imaginable.</p>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                        <div class="feature-desc">
+                            <h4>100% Natural Ingredients</h4>
+                            <p>No artificial colors, flavors, or preservatives.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-cow"></i></div>
+                        <div class="feature-desc">
+                            <h4>Fresh Local Dairy</h4>
+                            <p>Sourced daily from family-owned farms.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                        <div class="feature-desc">
+                            <h4>Made With Love</h4>
+                            <p>Hand-crafted in small batches for perfect texture.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavors Menu Section -->
+    <section id="flavors" class="flavors section bg-light">
+        <div class="container text-center">
+            <h2 class="section-title reveal">Our <span class="text-accent">Menu</span></h2>
+            <p class="section-subtitle reveal">Explore our delightful selection of artisanal ice creams.</p>
+            
+            <div class="flavor-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="classic">Classic</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+                <button class="filter-btn" data-filter="fruit">Fruit</button>
+                <button class="filter-btn" data-filter="chocolate">Chocolate</button>
+            </div>
+
+            <div class="flavors-grid reveal">
+                <!-- Flavor Card 1 -->
+                <div class="flavor-card" data-category="classic">
+                    <div class="flavor-img-box bg-pink">
+                        <img src="assets/images/flavor-classic.png" alt="Classic Vanilla" loading="lazy">
+                        <div class="price-tag">$4.50</div>
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Classic Vanilla</h3>
+                        <p>Rich, creamy, and timeless. Made with real Madagascar vanilla beans.</p>
+                        <button class="btn btn-outline btn-full">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Flavor Card 2 -->
+                <div class="flavor-card" data-category="premium">
+                    <div class="flavor-img-box bg-mint">
+                        <img src="assets/images/flavor-premium.png" alt="Premium Pistachio" loading="lazy">
+                        <div class="price-tag">$5.50</div>
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Premium Pistachio</h3>
+                        <p>Exquisite mint and roasted pistachios layered in creamy perfection.</p>
+                        <button class="btn btn-outline btn-full">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Flavor Card 3 -->
+                <div class="flavor-card" data-category="fruit">
+                    <div class="flavor-img-box bg-cream">
+                        <img src="assets/images/flavor-fruit.png" alt="Strawberry Sorbet" loading="lazy">
+                        <div class="price-tag">$4.50</div>
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Strawberry Crush</h3>
+                        <p>A refreshing burst of real strawberries in a crisp waffle cup.</p>
+                        <button class="btn btn-outline btn-full">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Flavor Card 4 -->
+                <div class="flavor-card" data-category="chocolate">
+                    <div class="flavor-img-box bg-brown">
+                        <img src="assets/images/flavor-chocolate.png" alt="Double Chocolate" loading="lazy">
+                        <div class="price-tag">$5.00</div>
+                    </div>
+                    <div class="flavor-info">
+                        <h3>Double Chocolate</h3>
+                        <p>Indulgent rich chocolate brownie pieces swirled with fudge.</p>
+                        <button class="btn btn-outline btn-full">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-cta reveal" style="margin-top: 3rem;">
+                <a href="#" class="btn btn-primary btn-large">View Full PDF Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container text-center reveal">
+            <h2 class="section-title">Happy <span class="text-accent">Scoops</span></h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Absolutely the best ice cream I've ever had! The Double Chocolate was out of this world. My kids loved the fun atmosphere!"</p>
+                    <div class="customer">- Sarah J.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section bg-light">
+        <div class="container text-center">
+            <h2 class="section-title reveal"><span class="text-accent">#Sukhi</span>Moments</h2>
+            <p class="section-subtitle reveal">Follow us on Instagram for daily sweetness.</p>
+            
+            <div class="gallery-grid reveal">
+                <!-- We reuse generated images with variations to showcase the gallery -->
+                <a href="#" class="gallery-item"><img src="assets/images/gallery-1.png" alt="Store Interior" loading="lazy"><div class="overlay"><i class="fab fa-instagram"></i></div></a>
+                <a href="#" class="gallery-item"><img src="assets/images/hero.png" alt="Cone selection" loading="lazy" style="object-fit:cover;"><div class="overlay"><i class="fab fa-instagram"></i></div></a>
+                <a href="#" class="gallery-item"><img src="assets/images/flavor-classic.png" alt="Vanilla scoop" loading="lazy"><div class="overlay"><i class="fab fa-instagram"></i></div></a>
+                <a href="#" class="gallery-item"><img src="assets/images/flavor-fruit.png" alt="Strawberry cup" loading="lazy"><div class="overlay"><i class="fab fa-instagram"></i></div></a>
+                <a href="#" class="gallery-item"><img src="assets/images/flavor-premium.png" alt="Pistachio bowl" loading="lazy"><div class="overlay"><i class="fab fa-instagram"></i></div></a>
+                <a href="#" class="gallery-item"><img src="assets/images/flavor-chocolate.png" alt="Chocolate bowl" loading="lazy"><div class="overlay"><i class="fab fa-instagram"></i></div></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations section">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Find <span class="text-accent">Us</span></h2>
+            
+            <div class="locations-wrapper reveal">
+                <div class="map-container">
+                    <!-- Placeholder map background, using a nice CSS gradient -->
+                    <div class="map-mockup">
+                        <div class="map-pin pulse"><i class="fas fa-map-marker-alt"></i></div>
+                        <p>Interactive Map Integration Here</p>
+                    </div>
+                </div>
+                
+                <div class="store-info-cards">
+                    <div class="store-card active-store">
+                        <h3>Downtown Parlor</h3>
+                        <p><i class="fas fa-map-pin"></i> 123 Sweet Street, Sugar Town, ST 12345</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sun: 11:00 AM - 10:00 PM</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <a href="#" class="btn btn-outline btn-sm">Get Directions</a>
+                    </div>
+                    <div class="store-card">
+                        <h3>Mall Kiosk</h3>
+                        <p><i class="fas fa-map-pin"></i> 456 Shopping Blvd, Sugar Town, ST 12345</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 10:00 AM - 9:00 PM</p>
+                        <p><i class="fas fa-phone"></i> (555) 987-6543</p>
+                        <a href="#" class="btn btn-outline btn-sm">Get Directions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="wave-top d-none-mobile">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C89.71,104.14,171,85.67,222.86,69.5,257.43,58.75,289.43,62.88,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        
+        <div class="container footer-content">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo footer-logo">
+                        <i class="fas fa-ice-cream"></i> Sukhi<span>Ice Cream</span>
+                    </a>
+                    <p class="footer-desc">Crafting smiles, one scoop at a time. The most family-friendly dessert destination.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#flavors">Our Menu</a></li>
+                        <li><a href="#">Catering & Events</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Sweet Newsletter</h4>
+                    <p>Subscribe for exclusive offers, new flavor alerts, and sweet deals!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-secondary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sukhi Ice Cream. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
